@@ -1,1 +1,2 @@
 Cameron Butler
+butlecam@oregonstate.edu
